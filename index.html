@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no"><title>SkyQ</title>
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<div id="login" class="screen">
+  <div class="box">
+  <div class="brand"><img src="logo.png" alt="Sky Q"></div>
+  <p class="hint">Xtream Codes oppure URL M3U. Premi OK su un campo per aprire la tastiera.</p>
+  <input id="f-server" placeholder="Server (es. http://host:porta)">
+  <input id="f-user" placeholder="Username">
+  <input id="f-pass" type="password" placeholder="Password">
+  <input id="f-m3u" placeholder="oppure URL playlist M3U">
+  <button id="f-go">Entra</button>
+  <div id="login-msg"></div></div>
+</div>
+<div id="home" class="screen" style="display:none">
+  <div id="top"><div class="brand"><img src="logo.png" alt="Sky Q"></div><div id="tabs"></div><div id="clock"></div></div>
+  <div id="chips"></div>
+  <input id="sq" placeholder="Scrivi il titolo (premi OK per la tastiera)">
+  <div id="content"></div>
+  <div id="minfo"></div>
+  <div id="foot">▲ ▼ ◀ ▶ naviga &nbsp;·&nbsp; OK seleziona &nbsp;·&nbsp; Indietro: livello precedente</div>
+</div>
+<div id="menu" class="screen" style="display:none"></div>
+<div id="detail" class="screen" style="display:none"></div>
+<video id="video" class="off" autoplay></video>
+<div id="player" class="screen" style="display:none"><div id="info"></div><div id="osd"></div></div>
+<script src="app.js"></script>
+<script src="android.js"></script>
+</body></html>
